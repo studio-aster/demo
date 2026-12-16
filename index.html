@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ιστοσελίδες για κουρεία και κομμωτήρια · Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@700&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font:16px/1.55 "Fira Sans",system-ui,sans-serif;color:#121417;background:#f5f3ee}
+  main{width:min(1080px,100% - 32px);margin:0 auto;padding:40px 0 56px}
+  h1{font:700 clamp(34px,6vw,52px)/1.05 "Fira Sans Condensed","Arial Narrow",sans-serif}
+  .intro{color:#4c525a;margin:12px 0 30px;max-width:36em}
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  a.card{display:block;background:#fff;border:1px solid #e2ded5;border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
+  a.card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+  a.card:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
+  .card img{display:block;width:100%;aspect-ratio:5/8;object-fit:cover;object-position:top;background:#eee}
+  .card div{padding:14px 16px 18px}
+  .card h2{font:700 24px/1.1 "Fira Sans Condensed","Arial Narrow",sans-serif}
+  .card p{color:#5b616a;font-size:15px;margin-top:4px}
+  .card span{display:inline-block;margin-top:10px;font-weight:600;color:#1d4fc4}
+  .note{margin-top:28px;font-size:14px;color:#6b7078}
+  @media (max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.card{display:grid!important;grid-template-columns:120px minmax(0,1fr)}.card img{height:100%;aspect-ratio:auto}}
+  .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px;margin:0 0 32px;padding:0;list-style:none;max-width:48em}
+  .feat li{padding-left:22px;position:relative}.feat li:before{content:"✓";position:absolute;left:0;color:#1d4fc4;font-weight:700}
+  .en{color:#6b7078;font-size:15px;margin:-18px 0 26px;max-width:40em}
+  h3{font:700 22px/1.2 "Fira Sans Condensed","Arial Narrow",sans-serif;margin:0 0 12px}
+  @media (max-width:760px){.feat{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Ιστοσελίδες για κουρεία και κομμωτήρια</h1>
+  <p class="intro">Πέντε σχέδια για ένα παράδειγμα μαγαζιού, το «Κουρείο Kostas». Άνοιξε όποιο θέλεις, κλείσε ένα ραντεβού και πάτησε «Διαχείριση» στο κάτω μέρος της σελίδας για να δεις τον πίνακα του καταστήματος.</p>
+  <p class="en">Five designs for a sample shop. Open any of them, book a test appointment, then tap “Διαχείριση” at the bottom to see the shop's admin panel.</p>
+  <h3>Τι περιλαμβάνει</h3>
+  <ul class="feat">
+    <li>Ελληνικά και αγγλικά με ένα κουμπί</li>
+    <li>Online ραντεβού ανά κουρέα, με ωράριο και διαλείμματα</li>
+    <li>Πίνακας διαχείρισης για τα ραντεβού</li>
+    <li>Τιμοκατάλογος, ομάδα, φωτογραφίες, χάρτης</li>
+    <li>Κουμπιά για τηλέφωνο, WhatsApp, Viber, Instagram</li>
+    <li>Σύνδεση με Fresha ή άλλο σύστημα ραντεβού, αν ήδη έχετε</li>
+  </ul>
+  <div class="grid">
+    <a class="card" href="1-mavi.html"><img src="img/1-mavi.jpg" alt="Μπλε βιτρίνα"><div><h2>1 · Μπλε βιτρίνα</h2><p>Παιχνιδιάρικο, με ζωγραφισμένη βιτρίνα.</p><span>Άνοιγμα / Open →</span></div></a>
+    <a class="card" href="2-sade.html"><img src="img/2-sade.jpg" alt="Απλό"><div><h2>2 · Απλό</h2><p>Λιτό και καθαρό, έμφαση στις τιμές.</p><span>Άνοιγμα / Open →</span></div></a>
+    <a class="card" href="3-klasik.html"><img src="img/3-klasik.jpg" alt="Κλασικό"><div><h2>3 · Κλασικό</h2><p>Παραδοσιακό κουρείο, ζεστά χρώματα.</p><span>Άνοιγμα / Open →</span></div></a>
+    <a class="card" href="4-vintage.html"><img src="https://images.unsplash.com/photo-1675599193990-33d71150902b?auto=format&fit=crop&w=700&h=1120&q=70" style="filter:sepia(.45) contrast(1.1)" alt="Vintage"><div><h2>4 · Vintage</h2><p>Old school, κόκκινο και μαύρο, σαν τατουάζ.</p><span>Άνοιγμα / Open →</span></div></a>
+    <a class="card" href="5-oldmoney.html"><img src="https://images.unsplash.com/photo-1611313151697-d626e818dddf?auto=format&fit=crop&w=700&h=1120&q=70" style="filter:grayscale(1)" alt="Κομψό"><div><h2>5 · Κομψό</h2><p>Λευκό, ασπρόμαυρες φωτογραφίες, κατόπιν ραντεβού.</p><span>Άνοιγμα / Open →</span></div></a>
+  </div>
+  <p class="note">Δείγμα: το μαγαζί δεν υπάρχει, οι φωτογραφίες είναι από το Unsplash, τιμές και ωράριο ενδεικτικά. Τα ραντεβού στο demo δεν στέλνονται πουθενά.</p>
+</main>
+</body>
+</html>
